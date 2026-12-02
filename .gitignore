@@ -4,9 +4,8 @@
 !.env.example
 
 # Large demo videos (>100 MB GitHub limit)
-demo/video/
+demo/video/Demo.mov
 *.mov
-*.mp4
 
 # Node / Frontend
 node_modules/
