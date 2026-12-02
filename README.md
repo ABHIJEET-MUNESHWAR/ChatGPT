@@ -4,6 +4,22 @@ A fullstack ChatGPT Clone built with **FastAPI + SQLAlchemy + Alembic + Redis/TT
 
 ---
 
+## Demo & Screenshots
+
+- **Video Demo**: [Watch Demo Video (MP4)](demo/video/Demo.mp4)
+
+### Screenshots
+
+| Feature | Preview |
+|---|---|
+| **Rich Content & Bullets** | ![Rich Content and Bullets](demo/screenshots/Bullets.png) |
+| **Inline Charts** | ![Inline Charts](demo/screenshots/Chart.png) |
+| **Syntax-Highlighted Code** | ![Syntax-Highlighted Code](demo/screenshots/Code.png) |
+| **Light Mode** | ![Light Mode](demo/screenshots/Light-Mode.png) |
+| **Settings** | ![Settings](demo/screenshots/Settings.png) |
+
+---
+
 ## Features Implemented
 
 ### Core
